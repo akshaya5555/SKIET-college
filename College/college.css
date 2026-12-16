@@ -1,0 +1,172 @@
+.college-header{
+    display: flex;
+    align-items:center;
+    
+    gap:100px;
+    color:rgb(105, 7, 105);
+    background-color:rgb(242, 228, 210);
+}
+.about-header{
+    color:honeydew;
+    background-color:rgb(105, 7, 105);
+}
+.about-description{
+    color:green;
+    background-color:yellow;
+
+}
+.marquee{
+    background-color:rgb(87, 2, 87);
+    color:gold;
+}
+.hero{
+    color:beige;
+    background-image:url(skit\ college.jpeg);
+    /* opacity: 0.31; */
+    background-size: cover;
+    background-position:center;
+    height:600px;
+}
+.top{
+    display:flex;
+    gap:50px;
+    color:rgb(233, 198, 4);
+    letter-spacing:5px;
+}
+.h1{
+    font-size:40px;
+    margin:20px;
+}
+.description{
+    border: top 4px;
+
+}
+.description p{
+    margin-top:5px;
+}
+.apply-header{
+    background-color: rgb(104, 6, 104);
+    color:goldenrod;
+}
+.form-row{
+    
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 25px;
+
+}
+
+.outer-box{
+    border: 5px solid rgb(186, 159, 5);
+    border-radius:10px;
+    padding: 30px;
+}
+.form-rowA{
+    
+   font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 25px;
+}
+
+textarea{
+    height:150px;
+    width: 400px;
+}
+.submit {
+    width: 50%;
+    padding: 10px;
+    background-color:rgb(91, 14, 91);
+  border-radius: 10px;
+    color:goldenrod;
+    margin: auto;
+    text-align:center;
+    display:block;
+}
+.container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+.vision-box{
+    background-color:rgb(124, 5, 132); 
+    width:50%;
+    padding: 50px;
+    border: 2px solid  rgb(210, 179, 20);
+    border-radius: 20px;
+}
+.mission-box{
+    background-color:rgb(124, 5, 132);
+    width:50%;
+    padding: 50px;
+    border: 2px solid rgb(210, 179, 20);
+    border-radius: 20px;
+
+}
+.placement-header{
+    background-color:rgb(126, 3, 137);
+    
+}
+.placement-box{
+    display: flex;
+     gap:20px;
+    padding:20px;
+}
+.training-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color:rgb(133, 8, 133);
+
+}
+.aptitude-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgb(133, 8, 133);
+}
+.technical-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgb(133, 8, 133);
+}
+.mock-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgb(133, 8, 133);
+}
+.company-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgb(133, 8, 133);
+}
+.career-box{
+    width:20%;
+    padding: 50px;
+    border: 2px solid gold;
+    border-radius: 20px;
+    background-color: rgb(133, 8, 133);
+}
+ .placement-p{
+     background-color: rgb(241, 241, 220);
+
+ }
+ .admission-header{
+    background-color: purple;
+ }
+ .ad-h{
+    background-color:rgb(255, 251, 251)
+ }
+ .links{
+    color:rgb(97, 4, 97)
+ }
+

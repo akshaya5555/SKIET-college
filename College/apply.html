@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Apply now</title>
+        <link rel = "stylesheet" href ="college.css">
+        <style>
+          body{
+            background-color: rgb(239, 239, 234)
+          }
+        </style>
+    </head>
+    
+    <body>
+          <form>
+        <div class = "apply-header">
+        <h3 align = "center">Apply Now</h3>
+        <h2 align = "center" style="color:beige; ">Apply for Sri Karthika</h2>
+        <p align = "center">Begin your engineering journey at Sri Karthika Institute of Engineering and <br>Technology.</p>
+        </div>
+        <div class = "outer-box">
+       
+        <h3 >A.Personal Information</h3>
+        <div class="form-row">
+            <div class = "form-group">
+         <label for = "name" >Name*:</label>
+        <input type ="text"  placeholder = "Enter your name"required><br><br>
+        </div>
+        <div class = "form-group">
+            <label for = "email" >Email*:</label>
+          <input type = "email" placeholder = "Enter your email" required><br><br>
+        </div>
+          <div class = "form-group">
+            <label for = "phone"  >Mobile Number*: </label>
+        
+          <input type = "tell" placeholder = "Enter your mobile number" required><br><br>
+            </div>
+         
+           <div class = "form-group">
+            <label for = "country" >Country*:</label>
+          <select type = "text" required>
+            <option value="select">Select Country</option>
+          <option value = "India">India</option>
+          <option value = "USA">USA</option>
+          <option value = "Canada">Canada</option>
+          </select><br><br>
+        </div>
+           <div class = "form-group">
+            <label for = "state" >State*:</label>
+          <input type = "text" placeholder = "Enter your state"required><br><br>
+         </div>
+         <div class = "form-group">
+            <label for = "city">City/District*:</label>
+          <input type = "text" placeholder = "Enter your city ordistrict" required><br><br>
+         </div>
+         <div class = "form-group">
+
+         </div>
+           <label for = "qualifications" >Previous Qualifications*:</label>
+          <select type = "text" required>
+            <option value="select">Select Qualification</option>
+          <option value = "10th">10th</option>
+          <option value = "12th">12th</option>
+          <option value = "Diploma">Diploma</option>
+          <option value = "Bachelor">Bachelor</option>
+          </select><br><br>
+         </div>
+         
+         <hr>
+         
+         <h3>B.Academic Preferences</h3>
+      <div class = "form-rowA">
+            <div class = "form-group">
+             <label for = "course" >Preferred Course*:</label>
+          <select type = "text" required>
+            <option value="select">Select Course</option>
+          <option value = "UG">Undergraduate</option>
+          <option value = "pg">Postgraduate</option>
+          <option value = "ph.d">Doctorate</option>
+          </select><br><br>
+          </div>
+          <div class = "form-group">
+             <label for = "department" >Preferred Department*:</label>
+          <select type = "text" required>
+            <option value="select">Select Department</option>
+          <option value = "CSE">Computer Science Engineering</option>
+          <option value = "ECE">Electronics and Communication Engineering</option>
+          <option value = "MECH">Mechanical Engineering</option>
+          </select><br><br>
+          </div>
+          <div class = "form-group">
+             <label for = "qualifications" >Academic Qualifications/Marks*</label>
+          <input type = "text" placeholder = "Class 12%/Diploma/Degree" required><br><br>
+            </div>
+        </div>
+        
+        <hr>
+        <h3>C.Queries&Guidance Needed</h3>
+        <div class = "form-rowB">
+            <label for = "message">Message / Any Specific Query:</label>
+            <p class = "star">*<p>
+            <textarea placeholder = "Share any specific queries regarding courses, eligibility, or admissions..."></textarea>
+            <hr>
+            <div class = "confidential" align = "center">
+                🔒 Official SKET Admissions · 100% Confidential
+    </div><br>
+           <button  class= "submit" >
+        Submit Application →
+    </button>
+
+        </div>
+        </div>  
+           
+    </form>
+    <form>
+    <!-- Your input fields -->
+
+    <!-- <button type="submit" class="submit">
+        Submit Application →
+    </button> -->
+</form>
+
+<!-- JavaScript -->
+<script>
+    document.querySelector("form").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("🎉 Application Submitted Successfully!\n\nThank you for choosing Sri Karthika Institute of Engineering and Technology.");
+
+        // Clear all form fields
+        this.reset();
+    });
+</script>
+
+</body>
+    </body>
+</html>
